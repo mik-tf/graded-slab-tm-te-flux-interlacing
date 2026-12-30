@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "6901c844a36dbbe8312d059b02481e103783cb0c3cc204d8f0256ad43abb9031",
+  "lines": 43,
+  "theorems": [
+    "DielectricFlux.flux_order",
+    "DielectricFlux.index_obstruction",
+    "DielectricFlux.cutoff",
+    "DielectricFlux.excess",
+    "DielectricFlux.asymmetric_cert"
+  ],
+  "modules": [
+    "DielectricFlux"
+  ],
+  "axioms": {
+    "DielectricFlux.flux_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DielectricFlux.index_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DielectricFlux.cutoff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DielectricFlux.excess": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DielectricFlux.asymmetric_cert": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,32 @@
+{
+  "title": "All-Index Integrated-Coordinate Dielectric Flux Interlacing and Mode-Count Excess for Concave Graded Slab Waveguides",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/graded-slab-tm-te-flux-interlacing",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For graded-index planar dielectric slab waveguides with permittivity epsilon(t) = b + V p(t) (b, V &gt; 0) in integrated coordinate dt/dx = p(t) on a bounded open interval I, where p in C^2(closure(I)) is positive on I with simple endpoint zeros and p'' &lt;= 0, we prove that the transverse magnetic (TM) depth cutoffs C_n strictly interlace the natural transverse electric (TE) cutoffs 0 = T_0 &lt; T_1 &lt; ... of -(p H')' = T H in L^2(I, dt): C_0 = 0 and T_{n-1} &lt; C_n &lt; T_n for every n &gt;= 1. Consequently, the exact guided-mode excess N_TM(V) - N_TE(V) equals 1 on the union of (C_n, T_n] for n &gt;= 1 and 0 elsewhere. For even profiles on a centered interval, the fundamental guided energies obey lambda_{TE,0} &lt; lambda_{TM,0} &lt; 0 for all V &gt; 0. Explicit certificates establish 1 &lt; C_1 &lt; 8/5 for the sech^2 Epstein profile (p(t) = 1 - t^2, b = 1) and the single TM disappearance threshold 1 &lt; A_c^{TM} &lt;= 1.9 &lt; 2 = A_c^{TE} for the asymmetric family eps(t) = 2 + 2(1 - t^2) + A t. Core inequalities and the degree-5 asymmetric supersolution polynomial certificate are formalized in Lean 4 on Mathlib v4.36.0 with zero sorry and standard axioms only, supplemented by a zero-libm C99 interval certifier and SymPy/Legendre-Galerkin/DOP853 checks.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "graded-index slab waveguide",
+    "transverse magnetic modes",
+    "transverse electric modes",
+    "Sturm-Liouville theory",
+    "spectral interlacing",
+    "cutoff thresholds",
+    "supersolution certificate"
+  ],
+  "language": "eng"
+}

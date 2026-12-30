@@ -1,0 +1,29 @@
+=== 1. SymPy Exact Symbolic Verification ===
+SymPy W_V transformation residual: 0
+SymPy W_inf integration-by-parts residual: 0
+SymPy sech^2 W_V = -V(1+V)/eps^2 and V=8/5 bound = -8/65 < 0
+SymPy A=19/10 supersolution polynomial verified (P(-1) = 9996, float min on [-1,1] = 9996.0)
+
+=== 2. Interlacing, Cutoffs, and Mode-Count Excess (N=55 vs N=70) ===
+Profile: Symmetric sech^2 (p(t) = 1 - t^2, b = 1)
+  T[0..5] = [0.0, 2.0, 6.0, 12.0, 20.0, 30.0] (max diff N55/N70 = 7.92e-13)
+  C[0..5] = [0.0, 1.41568377, 4.85738825, 10.31447612, 17.78064928, 27.25167239] (max diff N55/N70 = 1.66e-08)
+Profile: Nonsymmetric (p(t) = (1 - t^2)(1 + t/4), b = 1)
+  T[0..5] = [0.0, 1.96186666, 5.86379026, 11.72029359, 19.52940885, 29.29093071] (max diff N55/N70 = 2.56e-13)
+  C[0..5] = [0.0, 1.40276274, 4.7699423, 10.10622559, 17.40447106, 26.66000159] (max diff N55/N70 = 4.84e-08)
+RK5(4) shooting cross-check C_1 = 1.4156837661 (|RK5(4) - Galerkin| = 2.22e-15)
+
+=== 3. Physical Fundamental Ordering (p = 1 - t^2, b = 1) ===
+  V=  0.1: lam_TE,0=-0.00839202 < lam_TM,0=-0.00757384 < 0
+  V=  0.5: lam_TE,0=-0.13397460 < lam_TM,0=-0.10175770 < 0
+  V=  1.0: lam_TE,0=-0.38196601 < lam_TM,0=-0.27224239 < 0
+  V=  2.0: lam_TE,0=-1.00000000 < lam_TM,0=-0.71199005 < 0
+  V=  4.0: lam_TE,0=-2.43844719 < lam_TM,0=-1.88637443 < 0
+  V=  8.0: lam_TE,0=-5.62771868 < lam_TM,0=-4.85046402 < 0
+  V= 12.0: lam_TE,0=-9.00000000 < lam_TM,0=-8.13964472 < 0
+  V= 15.0: lam_TE,0=-11.59487516 < lam_TM,0=-10.70220587 < 0
+
+=== 4. Asymmetric Cutoff eps = 2 + 2(1 - t^2) + A t ===
+  A_c^TM = 1.7669259822 (N60 vs N75 diff = 1.31e-09) in (1, 1.9] < A_c^TE = 2.0
+
+ALL VERIFICATIONS PASSED CLEANLY! Data saved to results/flux_data.json

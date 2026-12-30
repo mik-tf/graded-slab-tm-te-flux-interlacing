@@ -1,0 +1,11 @@
+⚠ [18250/18254] Built DielectricFlux.Basic (9.4s)
+warning: DielectricFlux/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18254] Ran DielectricFlux.Basic:irArts
+warning: DielectricFlux/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18252/18254] Built DielectricFlux (5.6s)
+Build completed successfully (18254 jobs).
+'DielectricFlux.flux_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DielectricFlux.index_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DielectricFlux.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DielectricFlux.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DielectricFlux.asymmetric_cert' depends on axioms: [propext, Classical.choice, Quot.sound]

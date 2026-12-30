@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "All-Index Integrated-Coordinate Dielectric Flux Interlacing and Mode-Count Excess for Concave Graded Slab Waveguides"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/graded-slab-tm-te-flux-interlacing"
+license: CC-BY-4.0
+keywords:
+  - graded-index slab waveguide
+  - transverse magnetic modes
+  - transverse electric modes
+  - Sturm-Liouville theory
+  - spectral interlacing
+  - cutoff thresholds
+  - supersolution certificate

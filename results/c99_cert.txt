@@ -1,0 +1,16 @@
+compiler=gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+cflags=-std=c99 -Wall -Wextra -Werror -ffp-contract=off -mno-fma -fno-builtin
+libm_linked=0
+FMA=0
+-O0 == -O2 == UBSan (cert sha256=a33a4559c847809695121f04fbd12596e3706499b2a5429c225f986874d52383)
+-O0 == -O2 == UBSan (sabotage sha256=b75567e4943d364261109b2f1c3077b47abfa6e059756ccd5dd2b168f0d5f797)
+asym_poly_min_lo=0x1.385fffffffac6p+13 (>= 9995.999999) pass=1
+sech2_flux_quot_lb_at_1_lo=0x1.ffffffffffffcp-1 (>= 0.999999999999999) sech2_V8_5_residual_hi=-0x1.29548748bfdacp-2 (<= -0.290361) pass=1
+flux_order_checks=608 pass=1
+asym_deriv_min_d1_lo=0x1.ffffffffffff8p-1 (>= 0.999999999999999) asym_deriv_min_d2_lo=0x1.b9216ffffffe7p+2 (>= 6.892665) pass=1
+BASELINE CERT: PASS
+mutant_1_asym_poly_coeff: rejected=1 (min_lo=-114.323585)
+mutant_2_sech2_V_6_5: rejected=1 (res_hi=0.362519)
+mutant_3_flux_degenerate: rejected=1
+mutant_4_asym_A_lo_5_2: rejected=1 (min_d1=-0.031250)
+SELFTEST: PASS (4/4 sabotage mutants rejected)
