@@ -2,7 +2,7 @@
 title: "All-Index Integrated-Coordinate Dielectric Flux Interlacing and Mode-Count Excess for Concave Graded Slab Waveguides"
 description: "For concave graded-index dielectric slab waveguides in integrated coordinates dt/dx = p(t) with eps(t) = b + V p(t), the TM depth cutoffs C_n strictly interlace the TE cutoffs T_n across every mode index n >= 1, giving an exact {0, 1} mode-count excess, even-profile fundamental ordering, and certified symmetric and asymmetric bounds."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B24, 78A50, 35P15 (secondary).
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822567](https://doi.org/10.5281/zenodo.25822567). Preprint. CC BY 4.0.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -365,7 +365,7 @@ Transforming the transverse magnetic cutoff problem on a concave integrated-coor
 
 # Code and data {#sec.code}
 
-This archive contains the Lean 4 project in `lean/`, the zero-libm C99 interval certifier, Python verification scripts, and figure generator in `code/`, archived verification logs in `results/`, the figures in `figures/`, and an introduction for non-specialists in `intro/`. The code and data are archived at https://github.com/mik-tf/graded-slab-tm-te-flux-interlacing; the archived DOI is added in version 1.0.1.
+This archive contains the Lean 4 project in `lean/`, the zero-libm C99 interval certifier, Python verification scripts, and figure generator in `code/`, archived verification logs in `results/`, the figures in `figures/`, and an introduction for non-specialists in `intro/`. The code and data are archived at https://github.com/mik-tf/graded-slab-tm-te-flux-interlacing (DOI: 10.5281/zenodo.25822567).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

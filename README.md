@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25822567](https://doi.org/10.5281/zenodo.25822567))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822567.svg)](https://doi.org/10.5281/zenodo.25822567)
 
 Consider a planar dielectric slab waveguide with permittivity $\epsilon(t) = b + V p(t)$ ($b, V > 0$) expressed in the integrated physical coordinate $dx = dt/p(t)$ on a bounded open interval $I$, where $p \in C^2(\overline{I})$ is strictly positive on $I$, has simple zeros at both endpoints, and satisfies $p'' \le 0$ (physical $\log p(t(x))$ concavity). Letting $0 = T_0 < T_1 < T_2 < \dots$ denote the natural eigenvalues of $-(p H')' = T H$ in $L^2(I, dt)$, we establish that the transverse magnetic (TM) depth cutoffs $C_n$ strictly interlace the transverse electric (TE) cutoffs across every mode index and produce an exact $\{0, 1\}$ mode-count excess law.
 
@@ -40,7 +42,7 @@ The Lean 4 project builds with zero `sorry` and standard axioms only, verifying 
 
 ## Cite as
 
-Michaël Perreault, *All-Index Integrated-Coordinate Dielectric Flux Interlacing and Mode-Count Excess for Concave Graded Slab Waveguides*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *All-Index Integrated-Coordinate Dielectric Flux Interlacing and Mode-Count Excess for Concave Graded Slab Waveguides*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

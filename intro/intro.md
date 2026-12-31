@@ -2,7 +2,7 @@
 title: "How smooth optical waveguides interleave two light polarizations"
 description: "A plain-language introduction to the paper: in a smooth concave optical slab waveguide, transverse magnetic modes reach cutoff before transverse electric modes one by one across every mode index, creating an exact zero-or-one excess."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "How smooth waveguides interleave polarizations"
 
 **Keywords.** graded-index waveguide; polarization cutoffs; spectral interlacing; optical modes.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822567](https://doi.org/10.5281/zenodo.25822567). Preprint. CC BY 4.0.*
 
 An optical slab waveguide traps light inside a thin layer whose refractive index is higher than that of the surrounding cladding. When light travels along the slab, Maxwell's equations split into two families of waves: transverse electric (TE) modes, whose electric field points along the flat layer, and transverse magnetic (TM) modes, whose magnetic field points along the layer and feels spatial variations of the dielectric permittivity $\epsilon(x)$. It accompanies the research paper *All-Index Integrated-Coordinate Dielectric Flux Interlacing and Mode-Count Excess for Concave Graded Slab Waveguides*, which contains the full mathematical proofs.
 
